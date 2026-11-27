@@ -93,7 +93,7 @@ End with: `Contact the office if there's someone in need of prayer`
 The background color of the header title bar row (with the liturgical week name and date) must change based on the liturgical calendar to match the original Korean PDF:
 - **Red** (`.liturgical-red`): background `#e60000`, white title. Used for Pentecost Sunday, Palm Sunday, Good Friday, etc.
 - **Green** (`.liturgical-green`): background `#2d662b`, gold title. Used for Ordinary Time.
-- **Purple** (`.liturgical-purple`): background `#572478`, gold title. Used for Advent and Lent.
+- **Purple** (`.liturgical-purple`): background `#6e2257`, white title. Used for Advent and Lent.
 - **White/Gold** (`.liturgical-white`): background `#f4ddb4`, black title and black foreground. Used for Easter season, Christmas season, and specific solemnities/feasts.
 - **Rose** (`.liturgical-rose`): background `#b55a82`, pink title. Used for Laetare and Gaudete Sundays.
 
