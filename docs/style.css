@@ -258,12 +258,18 @@ body {
 /* ── Announcements ── */
 .announcements-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0 2rem;
+}
+.announcements-grid > div {
+  min-inline-size: 0;
 }
 .announcement {
   margin-bottom: 1rem;
   break-inside: avoid;
+}
+.announcement a {
+  overflow-wrap: anywhere;
 }
 .announcement h3 {
   font-size: 0.9rem;
@@ -539,7 +545,7 @@ body {
   .title-bar { padding: 0.5rem 1rem; flex-direction: column; gap: 0.2rem; }
   .church-info { flex-direction: column; padding: 0.75rem 1rem; gap: 0.5rem; }
   .church-info .right { text-align: left; }
-  .announcements-grid { grid-template-columns: 1fr; }
+  .announcements-grid { grid-template-columns: minmax(0, 1fr); }
   .bottom-row { grid-template-columns: 1fr; }
   .info-row { grid-template-columns: 1fr; }
   .church-name { font-size: 1.15rem; }
